@@ -1,0 +1,17 @@
+{
+    "ano": 2026,
+    "dados": [
+        {
+            "mes": 12,
+            "posts": [
+                {
+                    "id": 1,
+                    "dia": 5,
+                    "titulo": "Bem Vindo ao Acesso Antecipado!",
+                    "texto": "Após anos de desenvolvimento, o Sistema Gradus finalmente está lançado em acesso antecipado. Este é um projeto que visa colaborar com os professores e professoras do nosso Brasil, que mantém e gerenciam o ambiente escolar. Disponibilizar o projeto em acesso antecipado proporciona muitas vantagens aos usuários. A versão atual, apesar de ainda incompleta, pode perfeitamente já ser usada por dezenas de gestores. Desta forma, além de colaborarem para o financiar o projeto e seu desenvolvimento, ainda poderão sugerir diversas melhororias que até podem ser implementadas antes do lançamento da versão 1.0 do Sistema Gradus.",
+                    "versao": "0.12"
+                }
+            ]
+        }
+    ]
+}
